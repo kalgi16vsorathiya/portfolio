@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Portfolio Showcase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>My Web Design Portfolio</h1>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="web">Web Design</button>
+      <button class="filter-btn" data-category="app">App Design</button>
+      <button class="filter-btn" data-category="graphic">Graphic Design</button>
+    </div>
+  </header>
+
+  <section class="portfolio">
+    <!-- Project 1 -->
+    <div class="project-card" data-category="web">
+      <!-- <img src="images/project1-placeholder.jpg" alt="Project 1"> -->
+      <h3>Portfolio Website</h3>
+      <button class="view-details" data-project="1">View Details</button>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card" data-category="app">
+      <!-- <img src="images/project2-placeholder.jpg" alt="Project 2"> -->
+      <h3>Mobile App UI</h3>
+      <button class="view-details" data-project="2">View Details</button>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-card" data-category="graphic">
+      <!-- <img src="images/project3-placeholder.jpg" alt="Project 3"> -->
+      <h3>Branding Design</h3>
+      <button class="view-details" data-project="3">View Details</button>
+    </div>
+  </section>
+
+  <!-- Modal Popup -->
+  <div class="modal" id="projectModal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <div class="slider">
+        <div class="slides">
+          <img src="images/slide1-placeholder.jpg" alt="Slide 1">
+          <img src="images/slide2-placeholder.jpg" alt="Slide 2">
+          <img src="images/slide3-placeholder.jpg" alt="Slide 3">
+        </div>
+        <button class="prev">&#10094;</button>
+        <button class="next">&#10095;</button>
+      </div>
+      <div class="project-description">
+        <h2>Description</h2>
+        <h3>Dummy Paragaraph</h3>
+        <p>The Portfolio Website is a personal project created to showcase my web design and development work in an interactive and visually engaging way. Built using HTML, CSS, and JavaScript, the website includes multiple sections displaying projects, skills, and contact information. Each project is presented as a card that features a thumbnail image and category tags for easy navigation. Users can filter projects by type, such as web design, app design, or graphic design, allowing them to explore relevant work efficiently.
+
+Interactive elements like modal pop-ups provide detailed project information and image sliders offer multiple visual previews of each project. The website layout is responsive, ensuring smooth performance across devices. Clean typography, consistent color schemes, and simple navigation were prioritized to maintain a professional look. Overall, this portfolio website serves as a digital resume and creative showcase, reflecting both design aesthetics and technical proficiency in modern web development.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
